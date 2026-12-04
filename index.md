@@ -1,8 +1,8 @@
 
 
-Chernobyl Article Full Cut
+# **Chernobyl Article Full Cut**
 
-# **Disclaimer**
+## **Disclaimer**
 
 **This article was written from a conversation recalled from memory. While the authors have specialised knowledge of the subject, we are not historians, scientists or professional journalists, and mistakes are inevitable.**
 
